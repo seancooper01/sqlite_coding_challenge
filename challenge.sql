@@ -20,6 +20,16 @@ LIMIT 5;
 
 -- TASK 2: Total Revenue by Product Category
 
+SELECT
+  p.category,
+  SUM(oi.quantity * oi.unit_price) AS total_revenue
+FROM order_items AS oi
+JOIN products AS p
+  ON oi.product_id = p.id
+JOIN orders AS o
+  ON oi.order_id = o.id          
+GROUP BY p.category
+ORDER BY total_revenue DESC;
 
 -- TASK 3: Employees Earning Above Department Average
 
