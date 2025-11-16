@@ -12,4 +12,4 @@
 - IT shows the highest pay gap above the average, with Maya Bennett at $112,000 and the average being $105,333.
 
 ## Task 4 – Cities with the Most Loyal Customers
-- (to be filled after Task 4)
+- Tampa dominates, holding all 4 Gold customers. 
