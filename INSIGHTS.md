@@ -1,10 +1,12 @@
 # SQLite Coding Challenge – Insights
 
 ## Task 1 – Top 5 Customers by Total Spend
-- (to be filled after Task 1)
+- Jacob Foster is the highest in spending with $8722.67
+- The botton 2 spenders were within $31 of each other. 
 
 ## Task 2 – Total Revenue by Product Category
-- (to be filled after Task 2)
+- Electronics generated the most revenue at $25364.23
+- Stationery generated the least at $319.24
 
 ## Task 3 – Employees Above Department Average
 - (to be filled after Task 3)
