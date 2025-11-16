@@ -5,11 +5,11 @@
 - The botton 2 spenders were within $31 of each other. 
 
 ## Task 2 – Total Revenue by Product Category
-- Electronics generated the most revenue at $25364.23
-- Stationery generated the least at $319.24
+- Electronics generated the most revenue at $25364.23.
+- Stationery generated the least at $319.24.
 
 ## Task 3 – Employees Above Department Average
-- (to be filled after Task 3)
+- IT shows the highest pay gap above the average, with Maya Bennett at $112,000 and the average being $105,333.
 
 ## Task 4 – Cities with the Most Loyal Customers
 - (to be filled after Task 4)
